@@ -1,0 +1,33 @@
+Act as a Senior Python Full-Stack Developer and Application Architect. I want to build a scalable, low-cost expense and communication management application for Apartment Associations using a Python-based framework. The app should support both Web and Mobile platforms.
+
+🎯 Goal:
+Design and implement a full-stack application that allows Apartment Associations to register, manage expenses (including event-specific), connect bank/email accounts, and maintain contact directories for maintenance activities. The app should support admin roles, member enrollments, annual renewals, and controlled communication flows.
+
+📋 Functional Requirements:
+1. Apartment Associations register with their registration number, pending approval by the App Admin (hi.villinda3@gmail.com).
+2. App Admin assigns 3 Apt Admins per association to manage expenses and contacts.
+3. Annual renewal of Apt Association membership, with configurable renewal period and admin reassignment.
+4. Apt Admins connect their Association bank account and email account to the app. Emails should be viewable in-app. Admins can upload receipts and initiate UPI transfers (mocked).
+5. Apt Admins manage contacts for maintenance (add/update/delete).
+6. Apartment members enroll with phone, email, apartment number, building/floor. They can view contacts relevant to their apartment only.
+7. Apt Admins can manage event-specific expenses (e.g., Ganesh Chaturthi, Independence Day) and send event-related communications to all apartment members.
+8. Apt Admins can send general communications to all apartment members. Members can only send notes to Apt Admins, not to other members. Members can view names and apartment numbers of other members, but not contact them directly.
+
+⚙️ Technical Requirements:
+- Use a Python framework suitable for scalable, low-cost deployment (suggest FastAPI or Django).
+- Use SQLite or PostgreSQL for initial database setup.
+- Design for future migration to cloud (e.g., Azure or Google Cloud).
+- Web and Mobile support (suggest using React Native or Flutter for mobile; or PWA if budget is tight).
+- Modular codebase with clear separation of concerns (auth, admin, banking, email, contacts, expenses, events, communication).
+- Include formal/professional UI templates and RESTful APIs.
+- Provide mock integrations for UPI and email inbox (can be replaced later with real APIs).
+
+📦 Output:
+- Project folder structure
+- Database schema (ER diagram or models)
+- API endpoints with sample payloads
+- UI wireframes or templates (HTML or React Native views)
+- Deployment instructions for Replit and mobile packaging options
+- Suggestions for scaling and cost optimization
+
+Please generate the full working codebase or a detailed project scaffold that I can build upon using Replit.
